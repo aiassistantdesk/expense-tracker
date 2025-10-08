@@ -1,46 +1,68 @@
-# Getting Started with Create React App
+# 💰 Expense Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, full-featured expense tracking application built with React, TypeScript, and Tailwind CSS. Track your expenses, visualize spending patterns, and manage your finances effectively.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+### 📊 Dashboard
+- **Real-time Statistics**: Total spent, income, net balance, and transaction count
+- **Visual Analytics**: Monthly trend chart, category pie chart, payment mode bar chart
+- **Quick Insights**: Average daily spending, top category, and payment mode
 
-### `npm start`
+### 💸 Transaction Management
+- **Complete CRUD Operations**: Add, edit, and delete transactions
+- **Rich Data Fields**: Description, amount, category, tags, date, status, payment mode, bank account, receipt images
+- **Smart Filtering**: Filter by date range, categories, payment modes, bank accounts, transaction type
+- **Powerful Search**: Search by description, category, or tags
+- **Bulk Import**: Import from CSV files
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### 🎨 User Experience
+- **Dark Mode**: Toggle between light and dark themes
+- **Responsive Design**: Works on mobile, tablet, and desktop
+- **File-Based Storage**: Persistent data in local JSON file
+- **Customizable Settings**: Manage categories, payment modes, bank accounts
+- **Data Export**: Export to CSV for backup
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 🚀 Getting Started
 
-### `npm test`
+### Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Start the app: `npm run dev`
 
-### `npm run build`
+This starts:
+- Frontend on `http://localhost:3000`
+- Backend on `http://localhost:3001`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Available Scripts
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- `npm start` - Run frontend only
+- `npm run server` - Run backend only
+- `npm run dev` - Run both servers concurrently
+- `npm run build` - Build for production
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+- **React 19** + **TypeScript**
+- **Tailwind CSS** - Styling
+- **Recharts** - Data visualization
+- **Express.js** - Backend API
+- **File-based storage** - JSON persistence
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 📁 Data Storage
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+All data is stored in `/data/expenses.json`:
+- Persistent across browser sessions
+- Easy to backup
+- Private and local
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## 🔒 Privacy
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+- Local storage only - no cloud sync
+- Your data never leaves your device
+- CSV files with personal data are gitignored
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+**Made with ❤️ for better expense tracking**

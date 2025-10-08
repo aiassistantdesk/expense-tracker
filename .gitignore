@@ -21,3 +21,15 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Data files (keep your personal data private)
+/data/expenses.json
+
+# CSV files (your personal expense data)
+cleaned_expenses.csv
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
